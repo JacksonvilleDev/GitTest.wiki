@@ -53,7 +53,27 @@ We will use this repository to step through the process of contributing to these
 
      >git branch -a
 
-     The branches without the remotes/origin are local branches
+     The branches without the remotes/origin are local branches.  To work in a different branch e.g. 
+     "testbranch" use the git checkout command.
+
+      >git checkout -b testbranch origin/testbranch
+
+      This creates a local copy (testbranch) of the branch that is  kept on github (origin/testbranch).  
+      It also links the local copy to the github branch, so when you commit and push changes made in the local
+      branch the original github version is updated.  If you have already created the local branch, you can 
+      change branches by just
+
+      >git checkout _branchname_
+
+      e.g.
+
+      >git checkout testbranch
+
+
+
+ 
+   
+
 
    
 
