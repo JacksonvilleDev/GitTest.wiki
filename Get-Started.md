@@ -92,7 +92,24 @@ We will use this repository to step through the process of contributing to these
 
 -Git has a lot more commands than listed here.  Generally the help docs are useful just type
 
-      >git help 
+>git help
+
+-To ensure your local repository is up to date whenever starting a session you should issue the command
+
+>git pull
+
+This will update your local copy of the branch with changes that were committed elsewhere.  Your local copy will now be up to date.
+
+-You can delete local branches with:
+
+>git branch -d _localbranchname_
+
+
+
+-If you want to contribute to one of the projects.  Please send your Github username to JacksonvilleDev@protonmail.com
+
+
+
 
 
 
