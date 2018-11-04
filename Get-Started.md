@@ -43,7 +43,7 @@ We will use this repository to step through the process of contributing to these
 ### Make a branch
 
 
-2.
+1.
       By default you will be on a local copy of the master branch after you have cloned.  
       You can see the branch you are on by the command:
 
@@ -53,7 +53,7 @@ We will use this repository to step through the process of contributing to these
 
      >git branch -a
 
-     The branches without the remotes/origin are local branches.  To work in a different branch e.g. 
+2.   The branches without the remotes/origin are local branches.  To work in a different branch e.g. 
      "testbranch" use the git checkout command.
 
       >git checkout -b testbranch origin/testbranch
@@ -68,6 +68,31 @@ We will use this repository to step through the process of contributing to these
       e.g.
 
       >git checkout testbranch
+
+### Making changes and updating branches
+   1. After modifying files you can view status of your local repository by 
+
+      >git status
+
+   2. To track changes to your files type
+
+      >git add _file1_ _file2_  _file3_
+
+   3.  Commit these changes to your local repository with
+
+      >git commit -m "This is message about the changes made"
+
+   4.  Update the upstream repository by pushing your commits with
+
+       >git push
+
+       You will probably be prompted for your Github username and password.
+
+### Miscellaneous
+
+-Git has a lot more commands than listed here.  Generally the help docs are useful just type
+
+      >git help 
 
 
 
