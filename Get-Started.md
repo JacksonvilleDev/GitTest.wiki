@@ -32,9 +32,32 @@ We will use this repository to step through the process of contributing to these
 
       >git clone https://github.com/JacksonvilleDev/GitTest.git
 
-      This imports the repository and all of the related information into your directory.
+      This imports the repository and all of the related information into your directory. Move into the repository by typing:
 
       >cd GitTest
+
+      You can view the contents of the directory by 
+
+      >ls
+
+### Make a branch
+
+
+2.
+      By default you will be on a local copy of the master branch after you have cloned.  
+      You can see the branch you are on by the command:
+
+     >git branch
+
+     or
+
+     >git branch -a
+
+     The branches without the remotes/origin are local branches
+
+   
+
+
 
 
 
